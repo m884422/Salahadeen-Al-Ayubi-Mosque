@@ -1,24 +1,24 @@
 {
- "2026-12-23": {
+ "2026-12-25": {
   "Asr": {
-   "begin": "13:38",
-   "iqamah": "14:30"
+   "begin": "13:39",
+   "iqamah": "13:39"
   },
   "Dhuhr": {
-   "begin": "12:13",
-   "iqamah": "12:45"
+   "begin": "12:14",
+   "iqamah": "13:00"
   },
   "Fajr": {
    "begin": "06:54",
    "iqamah": "07:15"
   },
   "Isha": {
-   "begin": "17:32",
+   "begin": "17:33",
    "iqamah": "19:00"
   },
   "Maghrib": {
-   "begin": "15:56",
-   "iqamah": "15:56"
+   "begin": "15:57",
+   "iqamah": "15:57"
   }
  }
 }
